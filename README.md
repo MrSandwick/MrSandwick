@@ -23,3 +23,7 @@ I build full-stack web apps and enjoy owning them all the way to production, fro
 
 ---
 If you’d like to collaborate or chat about projects, feel free to connect.
+
+<p align="center">
+  <img width="360" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="A cat typing on a laptop">
+</p>
