@@ -1,26 +1,25 @@
 # Hey there! 👋
 
-I’m **Baatyrbek Turatov** — a graduate **Computer Science** student at **National Louis University** and a **software development enthusiast**.
+I’m **Baatyrbek Turatov**, a graduate **Computer Science** student at **National Louis University**.
 
-I build projects across **web development**, **DevOps**, and **data/AI**, and I enjoy learning new tools by shipping real things.
+I build full-stack web apps and enjoy owning them all the way to production, from the interface and API to containers, Kubernetes and monitoring. I run my own Kubernetes homelab, and I like learning new tools by shipping real things.
 
 - 🎯 Focus areas: **Full-Stack Development**, **Cloud/DevOps**, **Data & ML**
 
 ## Tech Stack
-**Web:** React, JavaScript, HTML, CSS, SASS, Three.js, Tailwind</br>
-**Backend:** Java, Python, MySQL, PostgreSQL, MongoDB</br>
-**DevOps/Cloud:** Git, GitHub, Docker, Jenkins, AWS, Terraform</br>
-**Data/ML:** Pandas, NumPy, Matplotlib, scikit-learn, TensorFlow</br>
-**Tools:** Figma, Bash</br>
+
+**Web:** TypeScript, JavaScript, React, Angular, HTML, CSS, SASS, Tailwind, Three.js<br>
+**Backend:** Python, Django, FastAPI, Node.js, Express, Java<br>
+**Databases:** PostgreSQL, MySQL, MongoDB<br>
+**DevOps/Cloud:** Docker, Kubernetes, Helm, Argo CD, GitHub Actions, Ansible, Terraform, Jenkins, AWS<br>
+**Observability:** Prometheus, Grafana, Loki<br>
+**Data/ML:** Pandas, NumPy, Matplotlib, scikit-learn, PyTorch, TensorFlow<br>
+**Mobile:** Kotlin, Jetpack Compose<br>
+**Tools:** Git, GitHub, Bash, Linux, Figma
 
 ## Links
-- LinkedIn: https://linkedin.com/in/bturatov  
+- LinkedIn: https://linkedin.com/in/bturatov
 - Portfolio: https://bturatov.me
-
-## What I’m working on
-- Building and improving full-stack apps and portfolio features
-- Strengthening backend skills + modern deployment workflows
-- Exploring ML projects with real datasets
 
 ---
 If you’d like to collaborate or chat about projects, feel free to connect.
